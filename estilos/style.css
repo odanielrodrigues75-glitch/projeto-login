@@ -1,0 +1,136 @@
+@charset "UTF-8";
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+    font-size:  2vw;
+}
+
+html,body{
+    width: 100vw;
+    height: 100vh;
+
+    background-image: linear-gradient(#5F2C82, #4C939A);
+}
+
+main{
+
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 50%;
+    width: 70%;
+    background-image: url(../imagens/metal.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom left;
+    background-attachment: fixed;
+    box-shadow: 0px 0px 5px black;
+    border-radius: 30px;
+}
+
+
+    div{
+    
+    height: 100%;
+    width: 50%;
+    margin-left: auto;
+    background-color: white;
+    padding: 10px;
+
+    border-top-right-radius:30px ;
+    border-bottom-right-radius:30px ;
+}
+
+h1{
+    margin: 10px;
+    text-align: center;
+    font-size: 150%;
+    font-weight: bolder;
+}
+
+p#boas-vindas{
+    text-align: justify;
+    background-color: white;
+}
+
+p{background-color: #5F2C82;
+padding-bottom: 1px;
+padding-top:1px;
+border-radius:10px ;
+margin-top: 1px;
+
+}
+
+span{color: white;
+display: inline-flex;
+   width: 10%;
+
+}
+
+input{
+    background-color: #80bec4;
+    box-shadow: none;
+    text-shadow: none;
+    color: rgb(90, 90, 90);
+    width: 87%;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: auto;
+ 
+}
+
+
+input#entrar:hover{background-color: #3c9199;box-shadow: 0px 0px 5px black;}
+
+
+input#entrar{
+    color: white;
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+
+input#senha:hover{background-color: lightgray;
+
+box-shadow: 0px 0px 5px black;
+}
+
+
+
+input#senha{
+    background-color: white;
+    border-style: solid;
+    border-color: aqua;
+    border-width: 1px;
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+p.senha{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+
+
+
+@media screen and (min-width:850px){
+*{font-size: 1vw;}
+}
+
+@media screen and (max-width:800px){
+*{font-size: 2vw;}
+main{height: 80%;
+width: 90%;
+}
+
+}
+
